@@ -16,6 +16,12 @@ Simple eSystem works in three pillars, in the order a customer experiences them:
 - [Hosting and security](https://simpleesystem.com/websites/hosting/): Managed website hosting at 99.99% uptime with outside monitoring, nightly backups, weekly updates, one-time-code sign-in, and same-day response to outages.
 - [Migrations](https://simpleesystem.com/websites/migrations/): Move your existing website to a managed platform as it stands. We test on a private address, map every redirect, and cut over only when it passes.
 
+## WordPress Admin Toolkit 0.8.1
+
+- [Customer quick start](https://simpleesystem.com/resources/wordpress/) Connect to WordPress with your own account and check permissions.
+- [Agent instructions, plain text](https://simpleesystem.com/resources/wordpress/WordPress-Agent-Start.txt) Guide the user through OAuth and test access without making changes.
+- [One-page customer guide, PDF](https://simpleesystem.com/resources/wordpress/WordPress-Customer-Quickstart.pdf) Download the four setup steps.
+
 ## Engagement
 - [Engagement](https://simpleesystem.com/engagement/): Fred answers every visitor, automated follow-up keeps the rest warm, and reputation work brings happy customers back to say so in public.
 - [AI assistants](https://simpleesystem.com/engagement/ai-assistants/): We deploy Fred and other AI team members that answer only from your content, book appointments, score leads, and hand off to your people. Tested monthly.

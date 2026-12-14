@@ -1,0 +1,13 @@
+Connect to my WordPress site and check access. Make no changes during this test.
+
+1. Use the exact Server URL from my invitation or WordPress > Tools > Connect an assistant > Copy URL. Ask for that URL if needed. Guide me through adding a remote MCP server with OAuth. Let me sign in and approve the app in WordPress. Never ask for passwords, codes or tokens.
+
+2. List the tools. Run wp_workflow_guide with task "connect" if available. Confirm the site and account with me before reading. Stop on a mismatch.
+
+3. Use wp_cms_discover to choose an allowed route. Make one ID-only wp_cms_read. For content access, try
+{"path":"/wp/v2/pages","params":{"per_page":1,"_fields":"id"}}
+Report success only after a real read. Do not display content.
+
+4. Check wp_workflow_guide with task "content" if available. Report separately whether I can draft posts, edit pages and publish. Mark unknowns. If blocked, explain the smallest next step. Stop here.
+
+For future edits, show me the proposed changes first. Save new work as a draft only with approval. For existing content, read the latest version and use a private preview. Ask explicitly before changing a live page or publishing.

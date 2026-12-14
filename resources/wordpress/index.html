@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect your assistant to WordPress | Simple eSystem</title>
+<meta name="description" content="Connect an AI assistant with your own WordPress account, approve the access it needs and run a read-only test. Includes instructions for your agent.">
+<link rel="canonical" href="https://simpleesystem.com/resources/wordpress/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simple eSystem">
+<meta property="og:title" content="Connect your assistant to WordPress | Simple eSystem">
+<meta property="og:description" content="Connect an AI assistant with your own WordPress account, approve the access it needs and run a read-only test. Includes instructions for your agent.">
+<meta property="og:url" content="https://simpleesystem.com/resources/wordpress/">
+<meta property="og:image" content="https://simpleesystem.com/assets/img/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/samsungone-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/samsungone-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="alternate" type="text/plain" title="Instructions for your WordPress agent" href="WordPress-Agent-Start.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://simpleesystem.com/#org","name":"Simple eSystem","url":"https://simpleesystem.com/","logo":"https://simpleesystem.com/assets/img/simple-e-logo.svg","image":"https://simpleesystem.com/assets/img/og-default.png","description":"Simple eSystem helps home service companies and local practices get recommended by Google and AI platforms, turn visits into booked work, and follow up with every lead.","telephone":"+18175411750","foundingDate":"2012","address":{"@type":"PostalAddress","addressRegion":"TX","addressCountry":"US"},"areaServed":[{"@type":"City","name":"Dallas, Texas"},{"@type":"City","name":"Fort Worth, Texas"},{"@type":"City","name":"Austin, Texas"}],"parentOrganization":{"@type":"Organization","name":"Simple AI System","url":"https://simpleaisystem.com"},"knowsAbout":["Search engine optimization","Answer engine optimization","Generative engine optimization","AI visibility","Local search","Website development","Managed website hosting","Website security","Website migration","Marketing automation","Reputation management","AI assistants"]},{"@type":"WebSite","@id":"https://simpleesystem.com/#website","url":"https://simpleesystem.com/","name":"Simple eSystem","publisher":{"@id":"https://simpleesystem.com/#org"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://simpleesystem.com/resources/wordpress/#page","url":"https://simpleesystem.com/resources/wordpress/","name":"Connect your assistant to WordPress | Simple eSystem","description":"Connect an AI assistant with your own WordPress account, approve the access it needs and run a read-only test. Includes instructions for your agent.","isPartOf":{"@id":"https://simpleesystem.com/#website"},"about":{"@id":"https://simpleesystem.com/#org"},"inLanguage":"en-US","dateModified":"2026-12-13"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://simpleesystem.com/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://simpleesystem.com/resources/"},{"@type":"ListItem","position":3,"name":"Connect your assistant to WordPress","item":"https://simpleesystem.com/resources/wordpress/"}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../index.html" aria-label="Simple eSystem home"><img src="../../assets/img/simple-e-logo.svg" alt="Simple eSystem" width="112" height="37"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../../getting-found/index.html">Getting found</a></li><li><a href="../../websites/index.html">Your website</a></li><li><a href="../../engagement/index.html">Engagement</a></li><li><a href="../../work/index.html">Our work</a></li><li><a href="../../pricing/index.html">Pricing</a></li><li><a href="../../about/index.html">About</a></li>
+        <li class="site-nav__cta"><a class="btn btn--primary" href="../../getting-found/ai-visibility-check/index.html">Run your AI check</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--sm site-header__cta" href="../../getting-found/ai-visibility-check/index.html">Run your AI check</a>
+  </div>
+</header>
+
+
+<main id="main">
+<nav class="crumbs container" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Home</a></li><li><a href="../index.html">Resources</a></li><li aria-current="page">WordPress</li></ol></nav>
+<div class="container">
+  <article class="article section section--tight">
+    <span class="kicker">Customer quick start</span>
+    <h1>Connect your assistant to WordPress</h1>
+    <div class="article__meta"><span>WordPress Admin Toolkit 0.8.1</span><span>Reviewed <time datetime="2026-12-13">December 13, 2026</time></span></div>
+    <p>Use your own WordPress login and an assistant that supports remote MCP servers with OAuth. You decide what it can do. To get guided help, paste the agent instructions into your assistant.</p>
+    <div class="btn-row">
+      <button type="button" id="copy-agent" class="btn btn--primary" hidden>Copy agent instructions</button>
+      <a href="WordPress-Agent-Start.txt" id="agent-file" class="btn btn--secondary" type="text/plain">Open agent text</a>
+      <a href="WordPress-Customer-Quickstart.pdf" class="btn btn--secondary" download>Download PDF</a>
+    </div>
+    <div id="copy-status" role="status" class="small muted" style="margin-top:14px"></div>
+
+    <h2>1. Copy your site’s server URL</h2>
+    <p>Open the setup link in your invitation or go to <strong>Tools → Connect an assistant</strong> in WordPress. Check your account. Under <strong>Server URL</strong>, choose <strong>Copy URL</strong>. Keep the page open.</p>
+
+    <h2>2. Add it to your assistant</h2>
+    <p>In your assistant’s settings, add a <strong>remote MCP server</strong> and paste the URL. Choose <strong>OAuth</strong> if asked. If that option is missing, ask your site team which assistant to use.</p>
+
+    <h2>3. Approve in WordPress</h2>
+    <p>Check the app, return address and account. Choose <strong>Edit content and media only</strong> for writing or <strong>Read only</strong> for research. Select <strong>Connect app</strong>. Sign in only on your WordPress site. Keep passwords, codes and tokens out of chat.</p>
+
+    <h2>4. Test without making changes</h2>
+    <p>On the setup page, choose <strong>Test the connection → Copy message</strong>. Paste it into your assistant. A successful test reads from your site and reports whether you can edit pages. Stop if the site or account is wrong.</p>
+    <p>Once the test passes, try asking your assistant to draft a post.</p>
+    <blockquote class="quote">“Write a short welcome post here in chat. Show it to me before saving a draft. Don’t publish anything.”</blockquote>
+    <p>To remove access, open <strong>Profile → Connected WordPress MCP apps → Disconnect</strong>.</p>
+  </article>
+</div>
+</main>
+<script>
+(function () {
+  if (!navigator.clipboard || !navigator.clipboard.writeText) return;
+  var button = document.getElementById('copy-agent');
+  var status = document.getElementById('copy-status');
+  // Keep the plain text link usable without JavaScript or clipboard access.
+  fetch(document.getElementById('agent-file').href, {redirect: 'error'})
+    .then(function (response) {
+      if (!response.ok || !/^text\/plain\b/i.test(response.headers.get('Content-Type'))) return;
+      return response.text();
+    })
+    .then(function (instructions) {
+      if (!instructions) return;
+      button.hidden = false;
+      button.addEventListener('click', function () {
+        navigator.clipboard.writeText(instructions).then(function () {
+          status.textContent = 'Copied. Paste the instructions into your assistant.';
+        }, function () {
+          status.textContent = 'Open agent text and copy the instructions manually.';
+        });
+      });
+    })
+    .catch(function () { /* The direct link is always available. */ });
+})();
+</script>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a href="../../index.html" aria-label="Simple eSystem home"><img src="../../assets/img/simple-e-logo.svg" alt="Simple eSystem" width="112" height="37"></a>
+        <p style="margin-top:18px">Get found, earn the visit, and answer every customer fast. Since 2012.</p>
+      </div>
+      <div>
+        <h2>What we do</h2>
+        <ul>
+          <li><a href="../../getting-found/index.html">Getting found</a></li>
+          <li><a href="../../websites/index.html">Your website</a></li>
+          <li><a href="../../engagement/index.html">Engagement</a></li>
+          <li><a href="../../industries/index.html">Industries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="../../pricing/index.html">Pricing</a></li>
+          <li><a href="../../work/index.html">Our work</a></li>
+          <li><a href="../../work/index.html#case-studies">Case studies</a></li>
+          <li><a href="../../blog/index.html">Blog</a></li>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../resources/index.html">Resources</a></li>
+          <li><a href="../../contact/index.html">Contact</a></li>
+          <li><a href="../../demo/index.html">Book a demo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Also</h2>
+        <ul>
+          <li><a href="../../getting-found/ai-visibility-check/index.html">Run your AI visibility check</a></li>
+          <li><a href="../../partners/index.html">Agencies: partner with us</a></li>
+          <li><a href="https://simpleaisystem.com" rel="noopener">Custom AI and automation: simpleaisystem.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 Simple eSystem</span>
+      <span>Dallas · Fort Worth · Austin</span>
+      <a href="tel:+18175411750">817-541-1750</a>
+      <a href="../../privacy/index.html">Privacy</a>
+      <a href="../../terms/index.html">Terms</a>
+    </div>
+  </div>
+</footer>
+
+
+<script src="../../assets/js/site.js" defer></script>
+
+
+<script async src="https://api.talktofred.ai/embed/wsk_l0mjxpeeotfmyq1rbhv1eqvldltujwpx24d3qmwt.js"></script>
+</body>
+</html>
