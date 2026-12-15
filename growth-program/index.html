@@ -25,13 +25,9 @@
 .gp-price{display:grid;gap:20px}
 @media(min-width:860px){.gp-price{grid-template-columns:1fr 1fr}}
 .gp-plan{border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,32px);background:#fff;display:flex;flex-direction:column;gap:6px}
-.gp-plan.is-on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .gp-plan .price{margin:8px 0 4px}
 .gp-plan ul{margin:10px 0 18px}
 .gp-plan .btn{margin-top:auto;align-self:flex-start}
-.gp-checkout{margin-top:28px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
-.gp-checkout__bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:16px 22px;border-bottom:1px solid var(--line);font-size:var(--fs-small)}
-.gp-checkout iframe{display:block;width:100%;height:1040px;border:0}
 .gp-incl{display:grid;gap:0;border-top:1.5px solid var(--ink)}
 .gp-incl__row{display:grid;gap:6px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
 @media(min-width:860px){.gp-incl__row{grid-template-columns:260px 1fr 190px;align-items:baseline}}
@@ -76,10 +72,11 @@
   <div class="container">
     <h1>Get found on Google and in AI answers. Turn the visit into a customer.</h1>
     <p class="lead">The Simple eSystem Growth Program is one monthly plan that covers the work most local businesses buy from four different vendors. We build your website, host and secure it, run your SEO and AEO, put Fred on your site to answer every visitor, and set up a CRM if you need one.</p>
-    <p class="answer">The Growth Program is $1,000 a month with a six-month minimum, or $10,000 paid upfront for 12 months. Your first payment starts the work. Most sites are live in under two weeks.</p>
+    <p class="answer">Start with a free 30-minute call. We’ll look at how customers find your business on Google and in AI answers and tell you where we’d start. No payment or commitment to book.</p>
     <div class="btn-row">
-      <a class="btn btn--primary" href="#start">Start the program</a>
-      <a class="btn btn--secondary" href="#cjw">See the CJW results</a>
+      <a class="btn btn--primary" href="https://links.simpleesystem.com/widget/booking/CVU9vT6S64xhbAGAuHGK">Book a visibility review</a>
+      <a class="btn btn--secondary" href="#start">See pricing</a>
+      <a class="link-arrow" href="#cjw">See the CJW results</a>
     </div>
   </div>
 </section>
@@ -181,28 +178,24 @@
 <section class="section" id="start" aria-labelledby="start-h">
   <div class="container">
     <div class="section-head">
-      <h2 id="start-h">Start the program today.</h2>
-      <p class="lead">Pick how you want to pay and check out below. Right after payment you'll answer a few quick onboarding questions, and we get to work.</p>
+      <h2 id="start-h">Growth Program pricing.</h2>
+      <p class="lead">Review the two plans below. If you’re ready to start, choose a plan to open checkout. After payment, you’ll get a short onboarding form.</p>
     </div>
-    <div class="gp-price">
-      <article class="gp-plan is-on" data-plan="monthly">
+    <div class="gp-price" id="checkout">
+      <article class="gp-plan" id="monthly">
         <h3>Monthly</h3>
         <p class="price"><b>$1,000</b> <span>a month</span></p>
         <p class="price__setup">Six-month minimum, then cancel anytime with 30 days notice.</p>
         <ul class="checklist"><li>Your first $1,000 starts the work and covers month one</li><li>Billed on the same day each month after that</li></ul>
-        <button class="btn btn--primary" type="button" data-plan-pick="monthly">Pay monthly</button>
+        <a class="btn btn--secondary" href="https://links.simpleesystem.com/payment-link/6b20187c0fe1722e06c893b5">Continue to monthly checkout</a>
       </article>
-      <article class="gp-plan" data-plan="yearly">
+      <article class="gp-plan" id="yearly">
         <h3>12 months upfront</h3>
         <p class="price"><b>$10,000</b> <span>for 12 months</span></p>
         <p class="price__setup">Saves two months against paying monthly.</p>
         <ul class="checklist"><li>One payment covers the full year</li><li>Everything in the program, no monthly bills</li></ul>
-        <button class="btn btn--secondary" type="button" data-plan-pick="yearly">Pay for 12 months</button>
+        <a class="btn btn--secondary" href="https://links.simpleesystem.com/payment-link/6b2018cb0fe1722e06c893b6">Continue to 12-month checkout</a>
       </article>
-    </div>
-    <div class="gp-checkout" id="checkout">
-      <div class="gp-checkout__bar"><b data-plan-label>Checkout: Monthly, $1,000 a month</b><a data-plan-link href="https://links.simpleesystem.com/payment-link/6b20187c0fe1722e06c893b5" target="_blank" rel="noopener">Open checkout in a new tab</a></div>
-      <iframe data-plan-frame src="https://links.simpleesystem.com/payment-link/6b20187c0fe1722e06c893b5" title="Growth Program checkout" loading="lazy" allow="payment"></iframe>
     </div>
     <p class="small muted" style="margin-top:14px">Payments are processed securely by Stripe. Questions before you buy? Call or text 214.934.2001.</p>
   </div>
@@ -229,10 +222,10 @@
     <div class="cta-close">
       <div>
         <h2>Ready when you are.</h2>
-        <p>Start the program today, or call us and we'll show you what ChatGPT and Claude say about your business right now.</p>
+        <p>Talk with our team first. We’ll show you what customers see when they search for a business like yours.</p>
         <div class="btn-row">
-          <a class="btn btn--primary" href="#start">Start the program</a>
-          <a class="btn btn--secondary" href="tel:+12149342001">Call 214.934.2001</a>
+          <a class="btn btn--primary" href="https://links.simpleesystem.com/widget/booking/CVU9vT6S64xhbAGAuHGK">Book a visibility review</a>
+          <a class="btn btn--secondary" href="#start">See pricing</a>
         </div>
       </div>
       <div class="sva-widget" id="fred" aria-label="Talk to Fred"></div>
@@ -293,20 +286,5 @@
 
 
 <script async src="https://api.talktofred.ai/embed/wsk_l0mjxpeeotfmyq1rbhv1eqvldltujwpx24d3qmwt.js"></script>
-<script>
-(function(){
-  var urls={monthly:'https://links.simpleesystem.com/payment-link/6b20187c0fe1722e06c893b5',yearly:'https://links.simpleesystem.com/payment-link/6b2018cb0fe1722e06c893b6'};
-  var labels={monthly:'Checkout: Monthly, $1,000 a month',yearly:'Checkout: 12 months upfront, $10,000'};
-  var frame=document.querySelector('[data-plan-frame]'),link=document.querySelector('[data-plan-link]'),lab=document.querySelector('[data-plan-label]');
-  function pick(p,scroll){
-    document.querySelectorAll('.gp-plan').forEach(function(c){var on=c.getAttribute('data-plan')===p;c.classList.toggle('is-on',on);var b=c.querySelector('button');b.classList.toggle('btn--primary',on);b.classList.toggle('btn--secondary',!on);});
-    if(frame.getAttribute('src')!==urls[p])frame.setAttribute('src',urls[p]);
-    link.href=urls[p];lab.textContent=labels[p];
-    if(scroll)document.getElementById('checkout').scrollIntoView({behavior:'smooth',block:'start'});
-  }
-  document.querySelectorAll('[data-plan-pick]').forEach(function(b){b.addEventListener('click',function(){pick(b.getAttribute('data-plan-pick'),true);});});
-  if(location.hash==='#yearly')pick('yearly',false);
-})();
-</script>
 </body>
 </html>
