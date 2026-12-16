@@ -1,0 +1,10 @@
+{
+  "name": "simpleesystem-site",
+  "private": true,
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/growth-program-onboarding-authorization.test.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "24.15.0"
+  }
+}
